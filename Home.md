@@ -106,3 +106,69 @@ Sistemai realizuoti buvo pasirinktos šios technologijos:
 ![image](https://github.com/AdomasMacevicius/Gardus-maistas/assets/100299281/4ec9a5e9-8e73-4924-b916-4aaf256bba8f)
 <br>
 3.12 pav. Platformos „Patiekalai“ lango iškarpa
+
+# 4. API specifikacija
+<div align="justify"> Šiame skyriuje pateikiami struktūriškai aprašyti API metodai, remiantis Twitter API specifikacijos pavyzdžiu. Svarbiausia informacija apie užklausų vykdymą pateikiama lentelėse. Taip pat aprašoma informacija apie galimas klaidas, kurios gali atsirasti apdorojant tam tikrą API užklausą. Užklausų lentelės parodomos žemiau: </div>
+<br>
+
+4.1 lentelė. GET ALL Restaurants specifikacija
+<br>
+![image](https://github.com/AdomasMacevicius/Gardus-maistas/assets/100299281/a013a276-8470-49c4-b915-7265f92f509a)
+
+4.2 lentelė. GET ONE Restaurant specifikacija
+<br>
+![image](https://github.com/AdomasMacevicius/Gardus-maistas/assets/100299281/a7f0a824-88af-4400-99fd-b663de51bcfc)
+
+4.3 lentelė. POST Restaurant specifikacija
+<br>
+![image](https://github.com/AdomasMacevicius/Gardus-maistas/assets/100299281/9e01173b-f49f-446b-85b4-669f55467ea4)
+
+4.4 lentelė. PUT Restaurant specifikacija
+<br>
+![image](https://github.com/AdomasMacevicius/Gardus-maistas/assets/100299281/1f757518-eba7-44c4-9545-a287a9f19bf3)
+
+4.5 lentelė. DELETE Restaurant specifikacija
+<br>
+![image](https://github.com/AdomasMacevicius/Gardus-maistas/assets/100299281/d9b96268-c6a3-40be-ac25-5f651a74e710)
+
+4.6 lentelė. GET ALL Menus specifikacija
+<br>
+![image](https://github.com/AdomasMacevicius/Gardus-maistas/assets/100299281/8f718551-20d6-418d-a128-82938966904a)
+
+4.7 lentelė. GET ONE Menu specifikacija
+<br>
+![image](https://github.com/AdomasMacevicius/Gardus-maistas/assets/100299281/b8e88081-c648-49e1-aded-fe88299a44b8)
+
+4.8 lentelė. POST Menu specifikacija
+<br>
+![image](https://github.com/AdomasMacevicius/Gardus-maistas/assets/100299281/9233f529-9401-4467-ba2d-86d878df97cc)
+
+4.9 lentelė. PUT Menu specifikacija
+<br>
+![image](https://github.com/AdomasMacevicius/Gardus-maistas/assets/100299281/74d6960d-cc25-4a61-97e6-137f1c24019f)
+
+4.10 lentelė. DELETE Menu specifikacija
+<br>
+![image](https://github.com/AdomasMacevicius/Gardus-maistas/assets/100299281/49a38b6f-8ecc-4a84-a6a5-58e833ac14aa)
+
+4.11 lentelė. GET ALL Meals specifikacija
+<br>
+![image](https://github.com/AdomasMacevicius/Gardus-maistas/assets/100299281/91bd3d77-3cdf-4236-b388-f66bf3879a86)
+
+4.12 lentelė. GET ONE Meal specifikacija
+<br>
+![image](https://github.com/AdomasMacevicius/Gardus-maistas/assets/100299281/3a1b52a2-780a-42ee-8c85-343e291085d2)
+
+4.13 lentelė. POST Meal specifikacija
+<br>
+![image](https://github.com/AdomasMacevicius/Gardus-maistas/assets/100299281/77fe1f36-a88c-480d-a7e2-3daf4f33c3bc)
+
+4.14 lentelė. PUT Meal specifikacija
+<br>
+![image](https://github.com/AdomasMacevicius/Gardus-maistas/assets/100299281/2039b187-2c73-479f-b775-6e38a193b6b7)
+
+4.15 lentelė. DELETE Meal specifikacija
+<br>
+![image](https://github.com/AdomasMacevicius/Gardus-maistas/assets/100299281/1c311b14-a268-4912-be3e-adcf7b8a29e3)
+
+# Išvados
