@@ -49,3 +49,60 @@ Sistemai realizuoti buvo pasirinktos šios technologijos:
 ![image](https://github.com/AdomasMacevicius/Gardus-maistas/assets/100299281/c95c98c6-e7ce-403d-8d4d-232a2c83b38c)
 <br>
 2.1 pav. „Gardus maistas“ sistemos diegimo diagrama
+
+# 3. Naudotojo sąsajos projektas
+<div align="justify"> Šiame skyriuje pateikiami projektuojamos sąsajos langų „wireframes“ ir juos atitinkančios realizacijos langų iškarpos. </div>
+
+## 3.1. Projektuojamos sąsajos „wireframes“
+<div align="justify"> Projektuojamos sistemos naudotojo sąsajos langų „wireframes“ parodyti pav. nr. 3.1-3-6: </div>
+
+![image](https://github.com/AdomasMacevicius/Gardus-maistas/assets/100299281/7f48db6c-9283-4819-bc25-ac310dfe0a5c)
+<br>
+3.1 pav. Platformos „Pradžia“ „wireframe“
+
+![image](https://github.com/AdomasMacevicius/Gardus-maistas/assets/100299281/3a9b715b-e036-42e6-a33b-64045f3d798f)
+<br>
+3.2 pav. Platformos „Sukurti“ „wireframe“
+
+![image](https://github.com/AdomasMacevicius/Gardus-maistas/assets/100299281/d1e700cf-58b3-4a0c-8023-d9be51b6b4f1)
+<br>
+3.3 pav. Platformos „Kavinė“ „wireframe“
+
+![image](https://github.com/AdomasMacevicius/Gardus-maistas/assets/100299281/36b5877e-230f-441d-9889-d799be4fe575)
+<br>
+3.4 pav. Platformos „Redaguoti“ „wireframe“
+
+![image](https://github.com/AdomasMacevicius/Gardus-maistas/assets/100299281/0ae0f96a-2afd-491a-953b-67c69831924e)
+<br>
+3.5 pav. Platformos „Šalinti“ „wireframe“
+
+![image](https://github.com/AdomasMacevicius/Gardus-maistas/assets/100299281/52b37261-4972-4d32-9cfd-7669e1fcac7f)
+<br>
+3.6 pav. Platformos „Patiekalai“ „wireframe“
+
+## 3.2. Realizacijos iškarpos
+<div align="justify"> Projektuojamos sistemos realizacijos langų iškarpos parodytos pav. nr. 3.7-3.12: </div>
+
+![image](https://github.com/AdomasMacevicius/Gardus-maistas/assets/100299281/5df0a703-201b-46d4-8b92-ae6bb1d8f1c3)
+<br>
+3.7 pav. Platformos „Pradžia“ lango iškarpa
+
+![image](https://github.com/AdomasMacevicius/Gardus-maistas/assets/100299281/638d8ab9-940f-417e-a63c-37557f17e71b)
+<br>
+3.8 pav. Platformos „Sukurti“ lango iškarpa
+
+![image](https://github.com/AdomasMacevicius/Gardus-maistas/assets/100299281/f2dc1f4b-04be-497c-90df-170af4c34b89)
+<br>
+3.9 pav. Platformos „Kavinė“ lango iškarpa
+
+![image](https://github.com/AdomasMacevicius/Gardus-maistas/assets/100299281/7291baa1-29ce-49da-9f57-212eea2fdfc9)
+<br>
+3.10 pav. Platformos „Redaguoti“ lango iškarpa
+
+![image](https://github.com/AdomasMacevicius/Gardus-maistas/assets/100299281/d07399eb-5909-4a35-a358-4460eded4450)
+<br>
+3.11 pav. Platformos „Šalinti“ lango iškarpa
+
+![image](https://github.com/AdomasMacevicius/Gardus-maistas/assets/100299281/4ec9a5e9-8e73-4924-b916-4aaf256bba8f)
+<br>
+3.12 pav. Platformos „Patiekalai“ lango iškarpa
