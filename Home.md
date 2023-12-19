@@ -14,6 +14,7 @@ Svečias galės:
 2. Peržiūrėti konkrečią kavinę:
    - Pamatyti aktualią informaciją;
    - Pamatyti kavinės meniu;
+   - Pamatyti patiekalų sąrašą;
 3. Užsiregistruoti prie platformos;
 4. Prisijungti prie platformos.
 
@@ -33,19 +34,18 @@ Administratorius galės:
    - Pašalinti meniu;
 3. Valdyti patiekalą:
    - Patalpinti patiekalo informaciją;
-   - Peržiūrėti patiekalų sąrašą;
    - Atnaujinti patiekalo informaciją;
    - Pašalinti patiekalą.
 
 # 2. Sistemos architektūra
 Sistemai realizuoti buvo pasirinktos šios technologijos:
-- Kliento pusei (angl. „Client-side“) – ASP.NET Core Blazor karkasas;
+- Kliento pusei (angl. „Client-side“) – JavaScript React biblioteka;
 - Serverio pusei (angl. „Server-side“) – ASP.NET Core karkasas. Duomenų bazei – PostgreSQL duomenų bazių valdymo sistema.
 
-<div align="justify"> Šis technologijų paketas buvo pasirinktas, nes yra vieningas naudotojo sąsajos ir API kūrimas, yra išvystytas šiuolaikinių kliento pusės karkasų integravimas bei suteikiama debesų kompiuterijai pritaikyta konfigūracijos sistema. </div>
+<div align="justify"> Šis technologijų paketas buvo pasirinktas, nes yra išvystytas šiuolaikinių kliento pusės bibliotekų integravimas bei suteikiama debesų kompiuterijai pritaikyta konfigūracijos sistema. </div>
 <br>
-<div align="justify"> Sistemos talpinimui yra naudojamas Azure serveris. Kiekviena sistemos dalis yra diegiama tame pačiame serveryje. Platforma pasiekiama per HTTPS protokolą. Duomenų manipuliavimui su duomenų baze yra reikalinga API, kuri taip pat pasiekiama per HTTPS protokolą. Pati API vykdo duomenų mainus su duomenų baze – tam naudojamas TCP/IP protokolas. Sistemos diegimo diagrama parodyta pav. nr. 2.1: </div>
+<div align="justify"> Sistemos talpinimui yra naudojamas DigitalOcean servisas. Kiekviena sistemos dalis yra diegiama tame pačiame servise. Platforma pasiekiama per HTTPS protokolą. Duomenų manipuliavimui su duomenų baze yra reikalinga API, kuri taip pat pasiekiama per HTTPS protokolą. Pati API vykdo duomenų mainus su duomenų baze – tam naudojamas TCP/IP protokolas. Sistemos diegimo diagrama parodyta pav. nr. 2.1: </div>
 
-![image](https://github.com/AdomasMacevicius/Gardus-maistas/assets/100299281/c9148694-3cf8-4930-86ae-cd3d9aa71ecf)
+![image](https://github.com/AdomasMacevicius/Gardus-maistas/assets/100299281/c95c98c6-e7ce-403d-8d4d-232a2c83b38c)
 <br>
 2.1 pav. „Gardus maistas“ sistemos diegimo diagrama
