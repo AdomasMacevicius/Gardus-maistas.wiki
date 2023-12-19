@@ -172,3 +172,7 @@ Sistemai realizuoti buvo pasirinktos šios technologijos:
 ![image](https://github.com/AdomasMacevicius/Gardus-maistas/assets/100299281/1c311b14-a268-4912-be3e-adcf7b8a29e3)
 
 # Išvados
+* Buvo realizuota serverio ir klientinė pusės, kurios naudoja API metodus komunikavimui su duomenų baze. Tarp sistemos objektų egzistuoja hierarchinis ryšys, kuris yra patogus šalinant aukščiausią hierarchijos objektą.
+* API metodai buvo įgyvendinti vadovaujantis „Minimal API“ architektūra. Naudojant šią architektūrą nereikia kurti „Controller“ klasių, bei išvengiama papildomo programinio kodo.
+* „JavaScript React“ biblioteka turi daug „imports“, kurie palengvina puslapių navigaciją ir vizualinį pateikimą.
+* Funkciniai reikalavimai „Prisijungti“ ir „Registruotis“ nebuvo realizuoti. Kadangi šio funkcionalumo nėra, autentifikacija ir autorizacija veikia tik serverio pusėje.
